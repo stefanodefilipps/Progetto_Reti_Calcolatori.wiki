@@ -1,3 +1,9 @@
+### REST API
+
+## OSS
+tutte le api per poter essere utilizzate necessitano dell'autenticazione dell'utente presso il server
+
+
 ## GET http://localhost:3000/Eventi
 **desc:** Permette di mostrare i nomi ditutti gli eventi associati all'utente registrato che esegue la richiesta 
 ## POST http://localhost:3000/Eventi
