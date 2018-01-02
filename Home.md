@@ -16,7 +16,7 @@ tutte le api per poter essere utilizzate necessitano dell'autenticazione dell'ut
 * mese
 * giorno
 * lat: latitudine del campetto
-* lng: langitudine del campetto<br/>
+* lng: longitudine del campetto<br/>
 ## GET http://localhost:3000/Eventi/{id}
 **desc:** Restituisce l'ggetto JSON corrispondente all'evento specificato da {id} se esistente nel database
 ## DELETE http://localhost:3000/Eventi/{id}
